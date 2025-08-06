@@ -1,0 +1,66 @@
+body{
+    width:100%;
+    height:100svh;
+    padding:0px;
+    margin:0px;
+    /* overflow: hidden ; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    flex-direction: column;
+    gap:50px;
+}
+.parent{
+    width:500px;
+    height:200px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+   /* // border:4px solid white, */
+   border-radius: 20px;
+   box-shadow:  0 0 5px #0ff,
+        0 0 10px #0ff,
+        0 0 20px #0ff,
+        0 0 40px #0ff,
+        0 0 80px #0ff; 
+        
+   
+    gap:20px;
+}
+.hours , .minutes , .seconds{
+    width:100px;
+    height:100px;
+    border:1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    font-weight: bold;
+    color:white;
+}
+.colon{
+    font-size: 80px;
+    color:white;
+}
+.parent2{
+    width:500px;
+    height:100px;
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   justify-content: space-evenly;
+   
+}
+.text{
+    color:white;
+    font-size: 24px;
+    font-weight: bold;
+    width:100px;
+    height:50px;
+    border:5px solid #0ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}

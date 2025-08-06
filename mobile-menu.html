@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mobile-menu</title>
+        <style>
+            .mobile-menu{
+                 width:200px;
+                 height:100svh;
+                 /* border:1px solid black; */
+                 display: flex;
+                 flex-direction: column;
+                 position: absolute;
+                 top:0px;
+                 transition: left 0.7s linear;
+                 cursor: pointer;
+                 left:-200px;
+                 background-color:white
+                   
+            }
+            .option{
+                width:100%;
+                padding:7px 0px;
+                font-size:18px;
+                border-bottom: 1px solid rgb(115, 112, 116);
+                border-radius:10px;
+                color:grey;
+
+            }
+            .times{
+                display:flex;
+                justify-content: center;
+                align-items: center;
+                padding-bottom: 3px;
+            width:fit-content;
+            align-self: end;
+            font-size:30px;
+            
+            width:20px;
+            height:20px;
+            color:white;
+            background-color: none;
+            
+            }
+            .option:hover{
+              color:rgb(87, 237, 87);
+            }
+            .menu{
+                cursor:pointer;
+             
+                color:black;
+            }
+           /* .times:hover{
+            background-color: red;
+            color:white;
+           } */
+
+        </style>
+    </head>
+    <body>
+        
+        <div class="menu" onclick="menuclick()">&#9776</div>
+        <div class="mobile-menu">
+            <div class="times" onclick="clicks()" id="t">&times;</div>
+            <div class="option">Home</div>
+            <div class="option">About</div>
+            <div class="option">Contact</div>
+            <div class="option">Pricing</div>
+        </div>
+        <script>
+            function clicks(){
+            document.getElementsByClassName("mobile-menu")[0].style="left:-200px";
+            document.getElementById("t").style="background-color:red ;color:white ;border-radius:50%;"
+             document.getElementsByClassName("menu")[0].style="color:black;"
+        }
+    
+        function menuclick(){
+             document.getElementsByClassName("mobile-menu")[0].style="left:0px;"
+              document.getElementById("t").style="background-color: rgb(151, 154, 154);color:black ;"
+            document.getElementsByClassName("menu")[0].style="color:white"
+        }
+              
+
+              
+        
+        </script>
+    </body>
+</html>

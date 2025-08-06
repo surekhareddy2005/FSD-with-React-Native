@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Window events</title>
+    <script>
+        // function fun(){
+        // alert("hey the page is completely loaded");
+        // }
+        // function fun1(){
+        //     alert("hey the page is resized")
+        // }
+        //   function fun3(){
+        //     alert("hey you are out of the body")
+        // }
+        // function fun4(){
+        //     alert("hey you just the clicked the window so your onfous is working");
+        // }
+        function fun5(){
+            alert("hey your page is scrolled");
+        }
+    // to write in script 
+
+    // window.onblur=fun
+
+    // function fun(){
+    //     alert("hey you are out of the body");
+    // }
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+    // to pass the arguments to the onblur it is directly not possible
+    window.onblur=function(){
+        fun("surekha");
+    }
+
+    function fun(name){
+        window.alert(name);
+    }
+    
+
+
+
+    </script>
+    <style>
+        .parent{
+            height:5000px;
+        }
+    </style>
+    </head>
+    <!-- <body onload="fun()"> -->
+        <!-- <body onresize="fun1()"> -->
+            <!-- <body onblur="fun3()"> -->
+        <!-- <body onfocus="fun4()"> -->
+            <body onscroll="fun5()">
+          <div class="parent"></div>      
+            
+        
+    </body>
+</html>
